@@ -12,6 +12,9 @@ Final-year Computer Engineering student at NMIMS (B.Tech, 2027) who builds full-
 
 ## Selected Projects
 
+**[Vaiu](https://github.com/siddharth-makwana/Vaiu)** (Python, FastAPI, LangGraph, React/TypeScript, Qwen2.5 + LoRA, MLX, Twilio)
+Voice agent for restaurant bookings in English and Hindi, through a browser voice form or a phone call. A LangGraph state machine with Pydantic-checked tool calls and a confirm-before-booking step enforced in code. Rules read each message first, then Groq (cloud) or my LoRA-fine-tuned Qwen2.5-1.5B on Apple MLX (offline) fills the gaps, and any detail the user did not clearly say is read back before booking. A CI gate runs 68 simulated conversations on every push and fails on any wrong booking.
+
 **[ApexFlow](https://github.com/siddharth-makwana/ApexFlow)** (Python, Flask, React, ChromaDB, MongoDB, Docker)
 Agentic RAG copilot that answers from company documents and live MongoDB data, with sources attached. Hybrid dense + BM25 retrieval with a cross-encoder rerank, per-user access filtering inside the retrieval step, ten switchable retrieval strategies, a model registry that falls back across Groq, Gemini and local Ollama models, voice mode, and a CI retrieval-regression gate.
 
@@ -25,15 +28,14 @@ Menu bar app that turns the edges of a Mac trackpad into controls: slide for vol
 Peer-to-peer renewable-energy marketplace where producers list solar, wind and biogas units and consumers and investors transact. Three roles (producer, consumer, investor) enforced by role-restricted API routes behind JWT authentication.
 
 **Private work** (no public repository)
-- **Vaiu**: bilingual (English/Hindi) voice AI agent for restaurant bookings. Uses Groq (Llama 3) for tool-calling conversation and the Web Speech API for voice, checks table availability, adds weather-aware seating advice, and sends confirmation emails to the customer and the restaurant owner.
 - **Dawn Littleton Music**: client site with a streaming player, role-based auth and an admin CMS (React 18, TypeScript, Supabase).
 
 ## Tech
 
 - **Languages:** Python, TypeScript, JavaScript, Java, C++, SQL, Swift
 - **Frontend:** React, Next.js, Tailwind CSS
-- **Backend and data:** Node.js, Express, Flask, MongoDB, Supabase, Firebase
-- **AI / LLM:** LangChain, LangGraph, Ollama, Hugging Face, ChromaDB, FAISS
+- **Backend and data:** Node.js, Express, Flask, FastAPI, MongoDB, SQLite, Supabase, Firebase
+- **AI / LLM:** LangChain, LangGraph, Ollama, Hugging Face, LoRA fine-tuning (PEFT), MLX, Groq, ChromaDB, FAISS, Twilio voice
 - **Tools:** Git, Docker, AWS, Vercel, Stripe
 - **Concepts:** REST API design, JWT/RBAC auth, agentic AI and tool calling, RAG, vector databases, hybrid retrieval (semantic + BM25)
 
