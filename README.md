@@ -1,8 +1,10 @@
 # Siddharth Makwana
 
-### AI-Integrated Full-Stack Developer
+### AI Engineer | RAG, LLM agents, voice AI & evals
 
-Final-year Computer Engineering student at NMIMS (B.Tech, 2027) who builds full-stack products with AI built in: RAG pipelines, tool-calling agents and voice interfaces on top of solid MERN foundations. I like shipping things people actually use, from client websites to local-first LLM tooling.
+Final-year Computer Engineering student at NMIMS (B.Tech, 2027) who builds and measures LLM applications: RAG pipelines, tool-calling agents and voice interfaces, with evals behind them and full-stack skills to ship them.
+
+**Available:** internship now, full-time from mid-2027.
 
 ## Currently
 
@@ -12,11 +14,14 @@ Final-year Computer Engineering student at NMIMS (B.Tech, 2027) who builds full-
 
 ## Selected Projects
 
+**[ApexFlow](https://github.com/siddharth-makwana/ApexFlow)** (Python, Flask, React, ChromaDB, MongoDB, Docker)
+Agentic RAG copilot that answers from company documents and live MongoDB data, with sources attached. Hybrid dense + BM25 retrieval with a cross-encoder rerank, per-user access filtering inside the retrieval step, ten switchable retrieval strategies, a model registry that falls back across Groq, Gemini and local Ollama models, voice mode, and a CI retrieval-regression gate. [Demo video](https://github.com/siddharth-makwana/ApexFlow/blob/main/docs/media/apexflow-walkthrough.mp4).
+
 **[Vaiu](https://github.com/siddharth-makwana/Vaiu)** (Python, FastAPI, LangGraph, React/TypeScript, Qwen2.5 + LoRA, MLX, Twilio)
 Voice agent for restaurant bookings in English and Hindi, through a browser voice form or a phone call. A LangGraph state machine with Pydantic-checked tool calls and a confirm-before-booking step enforced in code. Rules read each message first, then Groq (cloud) or my LoRA-fine-tuned Qwen2.5-1.5B on Apple MLX (offline) fills the gaps, and any detail the user did not clearly say is read back before booking. A CI gate runs 68 simulated conversations on every push and fails on any wrong booking.
 
-**[ApexFlow](https://github.com/siddharth-makwana/ApexFlow)** (Python, Flask, React, ChromaDB, MongoDB, Docker)
-Agentic RAG copilot that answers from company documents and live MongoDB data, with sources attached. Hybrid dense + BM25 retrieval with a cross-encoder rerank, per-user access filtering inside the retrieval step, ten switchable retrieval strategies, a model registry that falls back across Groq, Gemini and local Ollama models, voice mode, and a CI retrieval-regression gate.
+**[MCP Defence Comparison](https://github.com/siddharth-makwana/mcp-defence-comparison)** (Python, MCP SDK, PostgreSQL, Docker)
+Security evals for a tool-calling agent on an 8-tool MCP server. Three defences are added one at a time; the first two (restricted database roles with argument validation, and tool-description pinning) cut attack success from 15 of 36 to 2 of 36 held-out cases with no normal task blocked (gemini-3.5-flash-lite, one run per case).
 
 **[DriftSentry](https://github.com/siddharth-makwana/DriftSentry)** (Python, scikit-learn)
 Pre-registered study of when a fraud-detection model should retrain: 18 retraining triggers compared on PaySim (simulated drift) and IEEE-CIS (real drift). Each experiment's protocol was committed before its results, and the repo includes the raw results, reproduction commands and the paper.
@@ -32,11 +37,11 @@ Peer-to-peer renewable-energy marketplace where producers list solar, wind and b
 
 ## Tech
 
+- **AI / LLM:** LangChain, LangGraph, MCP, Ollama, Hugging Face, LoRA fine-tuning (PEFT), MLX, Groq, ChromaDB, FAISS, Twilio voice
 - **Languages:** Python, TypeScript, JavaScript, Java, C++, SQL, Swift
 - **Frontend:** React, Next.js, Tailwind CSS
-- **Backend and data:** Node.js, Express, Flask, FastAPI, MongoDB, SQLite, Supabase, Firebase
-- **AI / LLM:** LangChain, LangGraph, Ollama, Hugging Face, LoRA fine-tuning (PEFT), MLX, Groq, ChromaDB, FAISS, Twilio voice
-- **Tools:** Git, Docker, AWS, Vercel, Stripe
+- **Backend and data:** Node.js, Express, Flask, FastAPI, MongoDB, PostgreSQL, SQLite, Supabase, Firebase
+- **Tools:** Git, GitHub Actions, Docker, pytest, Vercel, Stripe
 - **Concepts:** REST API design, JWT/RBAC auth, agentic AI and tool calling, RAG, vector databases, hybrid retrieval (semantic + BM25)
 
 ## Certifications
